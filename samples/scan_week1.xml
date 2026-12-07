@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE nmaprun>
+<!-- Sample scan of a fictional home network (made-up hosts and MACs) -->
+<nmaprun scanner="nmap" args="nmap -sV -T4 --open 192.168.1.0/24 -oX scan_week1.xml" start="1764374400" startstr="Sun Nov 29 02:00:00 2026" version="7.95" xmloutputversion="1.05">
+<host><status state="up" reason="arp-response"/>
+<address addr="192.168.1.1" addrtype="ipv4"/><address addr="AA:BB:CC:00:00:01" addrtype="mac" vendor="Netgear"/>
+<hostnames><hostname name="router.lan" type="PTR"/></hostnames>
+<ports>
+<port protocol="tcp" portid="53"><state state="open"/><service name="domain" product="dnsmasq" version="2.89"/></port>
+<port protocol="tcp" portid="80"><state state="open"/><service name="http" product="lighttpd" version="1.4.69"/></port>
+<port protocol="tcp" portid="443"><state state="open"/><service name="https" product="lighttpd" version="1.4.69"/></port>
+</ports></host>
+<host><status state="up" reason="arp-response"/>
+<address addr="192.168.1.20" addrtype="ipv4"/><address addr="AA:BB:CC:00:00:20" addrtype="mac" vendor="Intel"/>
+<hostnames><hostname name="user-laptop.lan" type="PTR"/></hostnames>
+<ports>
+<port protocol="tcp" portid="22"><state state="open"/><service name="ssh" product="OpenSSH" version="9.6p1" extrainfo="Ubuntu"/></port>
+</ports></host>
+<host><status state="up" reason="arp-response"/>
+<address addr="192.168.1.30" addrtype="ipv4"/><address addr="AA:BB:CC:00:00:30" addrtype="mac" vendor="Raspberry Pi Trading"/>
+<hostnames><hostname name="pihole.lan" type="PTR"/></hostnames>
+<ports>
+<port protocol="tcp" portid="22"><state state="open"/><service name="ssh" product="OpenSSH" version="9.2p1" extrainfo="Debian"/></port>
+<port protocol="tcp" portid="53"><state state="open"/><service name="domain" product="dnsmasq" version="pi-hole-v2.90"/></port>
+<port protocol="tcp" portid="80"><state state="open"/><service name="http" product="lighttpd" version="1.4.69"/></port>
+</ports></host>
+<host><status state="up" reason="arp-response"/>
+<address addr="192.168.1.45" addrtype="ipv4"/><address addr="AA:BB:CC:00:00:45" addrtype="mac" vendor="HP"/>
+<hostnames><hostname name="printer.lan" type="PTR"/></hostnames>
+<ports>
+<port protocol="tcp" portid="631"><state state="open"/><service name="ipp" product="HP printer ipp"/></port>
+<port protocol="tcp" portid="9100"><state state="open"/><service name="jetdirect"/></port>
+</ports></host>
+<runstats><finished time="1764374520" timestr="Sun Nov 29 02:02:00 2026"/><hosts up="4" down="250" total="254"/></runstats>
+</nmaprun>

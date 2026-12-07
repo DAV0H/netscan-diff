@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE nmaprun>
+<!-- Same fictional network one week later. Things changed... -->
+<nmaprun scanner="nmap" args="nmap -sV -T4 --open 192.168.1.0/24 -oX scan_week2.xml" start="1764979200" startstr="Sun Dec  6 02:00:00 2026" version="7.95" xmloutputversion="1.05">
+<host><status state="up" reason="arp-response"/>
+<address addr="192.168.1.1" addrtype="ipv4"/><address addr="AA:BB:CC:00:00:01" addrtype="mac" vendor="Netgear"/>
+<hostnames><hostname name="router.lan" type="PTR"/></hostnames>
+<ports>
+<port protocol="tcp" portid="53"><state state="open"/><service name="domain" product="dnsmasq" version="2.90"/></port>
+<port protocol="tcp" portid="80"><state state="open"/><service name="http" product="lighttpd" version="1.4.69"/></port>
+<port protocol="tcp" portid="443"><state state="open"/><service name="https" product="lighttpd" version="1.4.69"/></port>
+<port protocol="tcp" portid="1900"><state state="open"/><service name="upnp" product="MiniUPnP" version="2.3.3"/></port>
+</ports></host>
+<host><status state="up" reason="arp-response"/>
+<address addr="192.168.1.20" addrtype="ipv4"/><address addr="AA:BB:CC:00:00:20" addrtype="mac" vendor="Intel"/>
+<hostnames><hostname name="user-laptop.lan" type="PTR"/></hostnames>
+<ports>
+<port protocol="tcp" portid="22"><state state="open"/><service name="ssh" product="OpenSSH" version="9.6p1" extrainfo="Ubuntu"/></port>
+<port protocol="tcp" portid="8080"><state state="open"/><service name="http" product="Werkzeug httpd" version="3.0.1" extrainfo="Python 3.12"/></port>
+</ports></host>
+<host><status state="up" reason="arp-response"/>
+<address addr="192.168.1.30" addrtype="ipv4"/><address addr="AA:BB:CC:00:00:30" addrtype="mac" vendor="Raspberry Pi Trading"/>
+<hostnames><hostname name="pihole.lan" type="PTR"/></hostnames>
+<ports>
+<port protocol="tcp" portid="22"><state state="open"/><service name="ssh" product="OpenSSH" version="9.2p1" extrainfo="Debian"/></port>
+<port protocol="tcp" portid="53"><state state="open"/><service name="domain" product="dnsmasq" version="pi-hole-v2.90"/></port>
+<port protocol="tcp" portid="80"><state state="open"/><service name="http" product="lighttpd" version="1.4.69"/></port>
+</ports></host>
+<host><status state="up" reason="arp-response"/>
+<address addr="192.168.1.77" addrtype="ipv4"/><address addr="DE:AD:BE:EF:00:77" addrtype="mac" vendor="Tuya Smart"/>
+<ports>
+<port protocol="tcp" portid="23"><state state="open"/><service name="telnet" product="BusyBox telnetd"/></port>
+<port protocol="tcp" portid="6668"><state state="open"/><service name="irc"/></port>
+</ports></host>
+<runstats><finished time="1764979330" timestr="Sun Dec  6 02:02:10 2026"/><hosts up="4" down="250" total="254"/></runstats>
+</nmaprun>
